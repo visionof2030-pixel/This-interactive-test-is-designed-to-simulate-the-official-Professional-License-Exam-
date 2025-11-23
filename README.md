@@ -341,7 +341,9 @@
 </div>
 
 <div class="container">
-    <h2>اختبار الرخصة المهنية – محاكاة شاملة</h2>
+    <h2>جميل الان اكتب في اعلى الصفحة بخط عريض.               “تم إعداد هذا الاختبار التفاعلي لمحاكاة الاختبار الرسمي للرخصة المهنية. إعداد: فهد الخالدي”
+
+“This interactive test is designed to simulate the official Professional License Exam. Prepared by: Fahad Alkhaldi”</h2>
     
     <div class="progress-bar">
         <div class="progress" id="progress"></div>
